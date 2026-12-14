@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11 16:45:59",
+ "generated_at": "2026-12-14 15:59:50",
  "rules": {
   "max_single_position": 0.3,
   "max_total_position": 0.8,
@@ -10,8 +10,36 @@
   "max_holding_days": 10,
   "_comment": "风控参数可根据实盘反馈调整。修改后重启选股器生效。"
  },
- "today": "2026-12-11",
+ "today": "2026-12-14",
  "history_10days": [
+  {
+   "date": "2026-12-14",
+   "weekday": "一",
+   "has_scan": true,
+   "has_trades": false,
+   "scan_count": 6,
+   "advice_count": 6,
+   "trade_count": 0,
+   "scan_time": "2026-12-14 15:58:40"
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "日",
+   "has_scan": false,
+   "has_trades": false,
+   "scan_count": 0,
+   "advice_count": 0,
+   "trade_count": 0
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "六",
+   "has_scan": false,
+   "has_trades": false,
+   "scan_count": 0,
+   "advice_count": 0,
+   "trade_count": 0
+  },
   {
    "date": "2026-12-11",
    "weekday": "五",
@@ -79,38 +107,226 @@
    "scan_count": 0,
    "advice_count": 0,
    "trade_count": 0
-  },
-  {
-   "date": "2026-12-04",
-   "weekday": "五",
-   "has_scan": true,
-   "has_trades": false,
-   "scan_count": 6,
-   "advice_count": 6,
-   "trade_count": 0,
-   "scan_time": "2026-12-04 02:13:31"
-  },
-  {
-   "date": "2026-12-03",
-   "weekday": "四",
-   "has_scan": false,
-   "has_trades": false,
-   "scan_count": 0,
-   "advice_count": 0,
-   "trade_count": 0
-  },
-  {
-   "date": "2026-12-02",
-   "weekday": "三",
-   "has_scan": true,
-   "has_trades": false,
-   "scan_count": 6,
-   "advice_count": 6,
-   "trade_count": 0,
-   "scan_time": "2026-12-02 22:58:16"
   }
  ],
  "days_detail": [
+  {
+   "date": "2026-12-14",
+   "weekday": "一",
+   "scan_time": "2026-12-14 15:58:40",
+   "total_zt": 20,
+   "advices": [
+    {
+     "code": "600396",
+     "name": "华电辽能",
+     "path": "A-连板",
+     "zt_count": 2,
+     "industry": "电力",
+     "industry_heat": 1.0,
+     "score": 0.527,
+     "action": "✅ 关注买入",
+     "gate_pass": true,
+     "gate_reason": "通过",
+     "pos_pct": 0.25,
+     "pos_note": "二板，主仓位",
+     "stop_pct": -0.08,
+     "target_pct": 0.16,
+     "max_hold_days": 10,
+     "discipline": [
+      "⛔ 单只 ≤ 25% 仓位，总仓 ≤ 80%",
+      "🛑 硬止损 -8%（到价无条件砍，不补仓）",
+      "🎯 目标 +16% 或 题材退潮即走",
+      "⏱ 最大持仓 10 天，到期强制复盘",
+      "📝 买入前写一句理由 + 信号来源（不写不买）",
+      "🔥 今日已亏 -5% 熔断 → 关 APP"
+     ],
+     "matched": [
+      "连板数达标",
+      "封单达标",
+      "未炸板",
+      "行业热度1.00"
+     ]
+    },
+    {
+     "code": "600797",
+     "name": "浙大网新",
+     "path": "A-连板",
+     "zt_count": 3,
+     "industry": "IT服务Ⅱ",
+     "industry_heat": 0.25,
+     "score": 0.492,
+     "action": "✅ 关注买入",
+     "gate_pass": true,
+     "gate_reason": "通过",
+     "pos_pct": 0.2,
+     "pos_note": "三板，半仓以内",
+     "stop_pct": -0.06,
+     "target_pct": 0.15,
+     "max_hold_days": 10,
+     "discipline": [
+      "⛔ 单只 ≤ 20% 仓位，总仓 ≤ 80%",
+      "🛑 硬止损 -6%（到价无条件砍，不补仓）",
+      "🎯 目标 +15% 或 题材退潮即走",
+      "⏱ 最大持仓 10 天，到期强制复盘",
+      "📝 买入前写一句理由 + 信号来源（不写不买）",
+      "🔥 今日已亏 -5% 熔断 → 关 APP"
+     ],
+     "matched": [
+      "连板数达标",
+      "封单达标",
+      "未炸板",
+      "行业热度0.25"
+     ]
+    },
+    {
+     "code": "600719",
+     "name": "大连热电",
+     "path": "A-连板",
+     "zt_count": 2,
+     "industry": "电力",
+     "industry_heat": 1.0,
+     "score": 0.407,
+     "action": "✅ 关注买入",
+     "gate_pass": true,
+     "gate_reason": "通过",
+     "pos_pct": 0.25,
+     "pos_note": "二板，主仓位",
+     "stop_pct": -0.08,
+     "target_pct": 0.16,
+     "max_hold_days": 10,
+     "discipline": [
+      "⛔ 单只 ≤ 25% 仓位，总仓 ≤ 80%",
+      "🛑 硬止损 -8%（到价无条件砍，不补仓）",
+      "🎯 目标 +16% 或 题材退潮即走",
+      "⏱ 最大持仓 10 天，到期强制复盘",
+      "📝 买入前写一句理由 + 信号来源（不写不买）",
+      "🔥 今日已亏 -5% 熔断 → 关 APP"
+     ],
+     "matched": [
+      "连板数达标",
+      "封单达标",
+      "未炸板",
+      "行业热度1.00"
+     ]
+    },
+    {
+     "code": "002432",
+     "name": "九安医疗",
+     "path": "A-连板",
+     "zt_count": 2,
+     "industry": "医疗器械",
+     "industry_heat": 0.125,
+     "score": 0.352,
+     "action": "✅ 关注买入",
+     "gate_pass": true,
+     "gate_reason": "通过",
+     "pos_pct": 0.25,
+     "pos_note": "二板，主仓位",
+     "stop_pct": -0.08,
+     "target_pct": 0.16,
+     "max_hold_days": 10,
+     "discipline": [
+      "⛔ 单只 ≤ 25% 仓位，总仓 ≤ 80%",
+      "🛑 硬止损 -8%（到价无条件砍，不补仓）",
+      "🎯 目标 +16% 或 题材退潮即走",
+      "⏱ 最大持仓 10 天，到期强制复盘",
+      "📝 买入前写一句理由 + 信号来源（不写不买）",
+      "🔥 今日已亏 -5% 熔断 → 关 APP"
+     ],
+     "matched": [
+      "连板数达标",
+      "封单达标",
+      "未炸板",
+      "行业热度0.12"
+     ]
+    },
+    {
+     "code": "603370",
+     "name": "华新精科",
+     "path": "A-连板",
+     "zt_count": 4,
+     "industry": "电机Ⅱ",
+     "industry_heat": 0.125,
+     "score": 0.315,
+     "action": "✅ 关注买入",
+     "gate_pass": true,
+     "gate_reason": "通过",
+     "pos_pct": 0.15,
+     "pos_note": "高位连板，轻仓试错",
+     "stop_pct": -0.06,
+     "target_pct": 0.15,
+     "max_hold_days": 10,
+     "discipline": [
+      "⛔ 单只 ≤ 15% 仓位，总仓 ≤ 80%",
+      "🛑 硬止损 -6%（到价无条件砍，不补仓）",
+      "🎯 目标 +15% 或 题材退潮即走",
+      "⏱ 最大持仓 10 天，到期强制复盘",
+      "📝 买入前写一句理由 + 信号来源（不写不买）",
+      "🔥 今日已亏 -5% 熔断 → 关 APP"
+     ],
+     "matched": [
+      "连板数达标",
+      "封单达标",
+      "未炸板",
+      "行业热度0.12"
+     ]
+    },
+    {
+     "code": "600126",
+     "name": "杭钢股份",
+     "path": "A-连板",
+     "zt_count": 2,
+     "industry": "普钢",
+     "industry_heat": 0.125,
+     "score": 0.274,
+     "action": "✅ 关注买入",
+     "gate_pass": true,
+     "gate_reason": "通过",
+     "pos_pct": 0.25,
+     "pos_note": "二板，主仓位",
+     "stop_pct": -0.08,
+     "target_pct": 0.16,
+     "max_hold_days": 10,
+     "discipline": [
+      "⛔ 单只 ≤ 25% 仓位，总仓 ≤ 80%",
+      "🛑 硬止损 -8%（到价无条件砍，不补仓）",
+      "🎯 目标 +16% 或 题材退潮即走",
+      "⏱ 最大持仓 10 天，到期强制复盘",
+      "📝 买入前写一句理由 + 信号来源（不写不买）",
+      "🔥 今日已亏 -5% 熔断 → 关 APP"
+     ],
+     "matched": [
+      "连板数达标",
+      "封单达标",
+      "未炸板",
+      "行业热度0.12"
+     ]
+    }
+   ],
+   "trades": [],
+   "trade_count": 0,
+   "advice_count": 6
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "日",
+   "scan_time": "",
+   "total_zt": 0,
+   "advices": [],
+   "trades": [],
+   "trade_count": 0,
+   "advice_count": 0
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "六",
+   "scan_time": "",
+   "total_zt": 0,
+   "advices": [],
+   "trades": [],
+   "trade_count": 0,
+   "advice_count": 0
+  },
   {
    "date": "2026-12-11",
    "weekday": "五",
@@ -1115,410 +1331,6 @@
    "trades": [],
    "trade_count": 0,
    "advice_count": 0
-  },
-  {
-   "date": "2026-12-04",
-   "weekday": "五",
-   "scan_time": "2026-12-04 02:13:31",
-   "total_zt": 20,
-   "advices": [
-    {
-     "code": "600171",
-     "name": "上海贝岭",
-     "path": "A-连板",
-     "zt_count": 1,
-     "industry": "半导体",
-     "industry_heat": 1.0,
-     "score": 0.56,
-     "action": "✅ 关注买入",
-     "gate_pass": true,
-     "gate_reason": "通过",
-     "pos_pct": 0.18,
-     "pos_note": "首板，轻仓埋伏",
-     "stop_pct": -0.08,
-     "target_pct": 0.16,
-     "max_hold_days": 10,
-     "discipline": [
-      "⛔ 单只 ≤ 18% 仓位，总仓 ≤ 80%",
-      "🛑 硬止损 -8%（到价无条件砍，不补仓）",
-      "🎯 目标 +16% 或 题材退潮即走",
-      "⏱ 最大持仓 10 天，到期强制复盘",
-      "📝 买入前写一句理由 + 信号来源（不写不买）",
-      "🔥 今日已亏 -5% 熔断 → 关 APP"
-     ],
-     "matched": [
-      "连板数达标",
-      "封单达标",
-      "未炸板",
-      "行业热度1.00"
-     ]
-    },
-    {
-     "code": "603893",
-     "name": "瑞芯微",
-     "path": "A-连板",
-     "zt_count": 1,
-     "industry": "半导体",
-     "industry_heat": 1.0,
-     "score": 0.56,
-     "action": "✅ 关注买入",
-     "gate_pass": true,
-     "gate_reason": "通过",
-     "pos_pct": 0.18,
-     "pos_note": "首板，轻仓埋伏",
-     "stop_pct": -0.08,
-     "target_pct": 0.16,
-     "max_hold_days": 10,
-     "discipline": [
-      "⛔ 单只 ≤ 18% 仓位，总仓 ≤ 80%",
-      "🛑 硬止损 -8%（到价无条件砍，不补仓）",
-      "🎯 目标 +16% 或 题材退潮即走",
-      "⏱ 最大持仓 10 天，到期强制复盘",
-      "📝 买入前写一句理由 + 信号来源（不写不买）",
-      "🔥 今日已亏 -5% 熔断 → 关 APP"
-     ],
-     "matched": [
-      "连板数达标",
-      "封单达标",
-      "未炸板",
-      "行业热度1.00"
-     ]
-    },
-    {
-     "code": "000555",
-     "name": "神州信息",
-     "path": "A-连板",
-     "zt_count": 2,
-     "industry": "IT服务Ⅱ",
-     "industry_heat": 0.75,
-     "score": 0.557,
-     "action": "✅ 关注买入",
-     "gate_pass": true,
-     "gate_reason": "通过",
-     "pos_pct": 0.25,
-     "pos_note": "二板，主仓位",
-     "stop_pct": -0.08,
-     "target_pct": 0.16,
-     "max_hold_days": 10,
-     "discipline": [
-      "⛔ 单只 ≤ 25% 仓位，总仓 ≤ 80%",
-      "🛑 硬止损 -8%（到价无条件砍，不补仓）",
-      "🎯 目标 +16% 或 题材退潮即走",
-      "⏱ 最大持仓 10 天，到期强制复盘",
-      "📝 买入前写一句理由 + 信号来源（不写不买）",
-      "🔥 今日已亏 -5% 熔断 → 关 APP"
-     ],
-     "matched": [
-      "连板数达标",
-      "封单达标",
-      "未炸板",
-      "行业热度0.75"
-     ]
-    },
-    {
-     "code": "603232",
-     "name": "格尔软件",
-     "path": "A-连板",
-     "zt_count": 3,
-     "industry": "软件开发",
-     "industry_heat": 0.5,
-     "score": 0.555,
-     "action": "✅ 关注买入",
-     "gate_pass": true,
-     "gate_reason": "通过",
-     "pos_pct": 0.2,
-     "pos_note": "三板，半仓以内",
-     "stop_pct": -0.06,
-     "target_pct": 0.15,
-     "max_hold_days": 10,
-     "discipline": [
-      "⛔ 单只 ≤ 20% 仓位，总仓 ≤ 80%",
-      "🛑 硬止损 -6%（到价无条件砍，不补仓）",
-      "🎯 目标 +15% 或 题材退潮即走",
-      "⏱ 最大持仓 10 天，到期强制复盘",
-      "📝 买入前写一句理由 + 信号来源（不写不买）",
-      "🔥 今日已亏 -5% 熔断 → 关 APP"
-     ],
-     "matched": [
-      "连板数达标",
-      "封单达标",
-      "未炸板",
-      "行业热度0.50"
-     ]
-    },
-    {
-     "code": "002268",
-     "name": "电科网安",
-     "path": "A-连板",
-     "zt_count": 2,
-     "industry": "计算机设",
-     "industry_heat": 0.5,
-     "score": 0.495,
-     "action": "✅ 关注买入",
-     "gate_pass": true,
-     "gate_reason": "通过",
-     "pos_pct": 0.25,
-     "pos_note": "二板，主仓位",
-     "stop_pct": -0.08,
-     "target_pct": 0.16,
-     "max_hold_days": 10,
-     "discipline": [
-      "⛔ 单只 ≤ 25% 仓位，总仓 ≤ 80%",
-      "🛑 硬止损 -8%（到价无条件砍，不补仓）",
-      "🎯 目标 +16% 或 题材退潮即走",
-      "⏱ 最大持仓 10 天，到期强制复盘",
-      "📝 买入前写一句理由 + 信号来源（不写不买）",
-      "🔥 今日已亏 -5% 熔断 → 关 APP"
-     ],
-     "matched": [
-      "连板数达标",
-      "封单达标",
-      "未炸板",
-      "行业热度0.50"
-     ]
-    },
-    {
-     "code": "000066",
-     "name": "中国长城",
-     "path": "A-连板",
-     "zt_count": 1,
-     "industry": "计算机设",
-     "industry_heat": 0.5,
-     "score": 0.435,
-     "action": "✅ 关注买入",
-     "gate_pass": true,
-     "gate_reason": "通过",
-     "pos_pct": 0.18,
-     "pos_note": "首板，轻仓埋伏",
-     "stop_pct": -0.08,
-     "target_pct": 0.16,
-     "max_hold_days": 10,
-     "discipline": [
-      "⛔ 单只 ≤ 18% 仓位，总仓 ≤ 80%",
-      "🛑 硬止损 -8%（到价无条件砍，不补仓）",
-      "🎯 目标 +16% 或 题材退潮即走",
-      "⏱ 最大持仓 10 天，到期强制复盘",
-      "📝 买入前写一句理由 + 信号来源（不写不买）",
-      "🔥 今日已亏 -5% 熔断 → 关 APP"
-     ],
-     "matched": [
-      "连板数达标",
-      "封单达标",
-      "未炸板",
-      "行业热度0.50"
-     ]
-    }
-   ],
-   "trades": [],
-   "trade_count": 0,
-   "advice_count": 6
-  },
-  {
-   "date": "2026-12-03",
-   "weekday": "四",
-   "scan_time": "",
-   "total_zt": 0,
-   "advices": [],
-   "trades": [],
-   "trade_count": 0,
-   "advice_count": 0
-  },
-  {
-   "date": "2026-12-02",
-   "weekday": "三",
-   "scan_time": "2026-12-02 22:58:16",
-   "total_zt": 20,
-   "advices": [
-    {
-     "code": "000158",
-     "name": "常山北明",
-     "path": "A-连板",
-     "zt_count": 5,
-     "industry": "IT服务Ⅱ",
-     "industry_heat": 1.0,
-     "score": 0.8,
-     "action": "✅ 关注买入",
-     "gate_pass": true,
-     "gate_reason": "通过",
-     "pos_pct": 0.15,
-     "pos_note": "高位连板，轻仓试错",
-     "stop_pct": -0.06,
-     "target_pct": 0.15,
-     "max_hold_days": 10,
-     "discipline": [
-      "⛔ 单只 ≤ 15% 仓位，总仓 ≤ 80%",
-      "🛑 硬止损 -6%（到价无条件砍，不补仓）",
-      "🎯 目标 +15% 或 题材退潮即走",
-      "⏱ 最大持仓 10 天，到期强制复盘",
-      "📝 买入前写一句理由 + 信号来源（不写不买）",
-      "🔥 今日已亏 -5% 熔断 → 关 APP"
-     ],
-     "matched": [
-      "连板数达标",
-      "封单达标",
-      "未炸板",
-      "行业热度1.00"
-     ]
-    },
-    {
-     "code": "002261",
-     "name": "拓维信息",
-     "path": "A-连板",
-     "zt_count": 5,
-     "industry": "软件开发",
-     "industry_heat": 0.462,
-     "score": 0.645,
-     "action": "✅ 关注买入",
-     "gate_pass": true,
-     "gate_reason": "通过",
-     "pos_pct": 0.15,
-     "pos_note": "高位连板，轻仓试错",
-     "stop_pct": -0.06,
-     "target_pct": 0.15,
-     "max_hold_days": 10,
-     "discipline": [
-      "⛔ 单只 ≤ 15% 仓位，总仓 ≤ 80%",
-      "🛑 硬止损 -6%（到价无条件砍，不补仓）",
-      "🎯 目标 +15% 或 题材退潮即走",
-      "⏱ 最大持仓 10 天，到期强制复盘",
-      "📝 买入前写一句理由 + 信号来源（不写不买）",
-      "🔥 今日已亏 -5% 熔断 → 关 APP"
-     ],
-     "matched": [
-      "连板数达标",
-      "封单达标",
-      "未炸板",
-      "行业热度0.46"
-     ]
-    },
-    {
-     "code": "000034",
-     "name": "神州数码",
-     "path": "A-连板",
-     "zt_count": 1,
-     "industry": "IT服务Ⅱ",
-     "industry_heat": 1.0,
-     "score": 0.545,
-     "action": "✅ 关注买入",
-     "gate_pass": true,
-     "gate_reason": "通过",
-     "pos_pct": 0.18,
-     "pos_note": "首板，轻仓埋伏",
-     "stop_pct": -0.08,
-     "target_pct": 0.16,
-     "max_hold_days": 10,
-     "discipline": [
-      "⛔ 单只 ≤ 18% 仓位，总仓 ≤ 80%",
-      "🛑 硬止损 -8%（到价无条件砍，不补仓）",
-      "🎯 目标 +16% 或 题材退潮即走",
-      "⏱ 最大持仓 10 天，到期强制复盘",
-      "📝 买入前写一句理由 + 信号来源（不写不买）",
-      "🔥 今日已亏 -5% 熔断 → 关 APP"
-     ],
-     "matched": [
-      "连板数达标",
-      "封单达标",
-      "未炸板",
-      "行业热度1.00"
-     ]
-    },
-    {
-     "code": "603608",
-     "name": "天创股份",
-     "path": "A-连板",
-     "zt_count": 4,
-     "industry": "服装家纺",
-     "industry_heat": 0.154,
-     "score": 0.35,
-     "action": "✅ 关注买入",
-     "gate_pass": true,
-     "gate_reason": "通过",
-     "pos_pct": 0.15,
-     "pos_note": "高位连板，轻仓试错",
-     "stop_pct": -0.06,
-     "target_pct": 0.15,
-     "max_hold_days": 10,
-     "discipline": [
-      "⛔ 单只 ≤ 15% 仓位，总仓 ≤ 80%",
-      "🛑 硬止损 -6%（到价无条件砍，不补仓）",
-      "🎯 目标 +15% 或 题材退潮即走",
-      "⏱ 最大持仓 10 天，到期强制复盘",
-      "📝 买入前写一句理由 + 信号来源（不写不买）",
-      "🔥 今日已亏 -5% 熔断 → 关 APP"
-     ],
-     "matched": [
-      "连板数达标",
-      "封单达标",
-      "未炸板",
-      "行业热度0.15"
-     ]
-    },
-    {
-     "code": "600839",
-     "name": "四川长虹",
-     "path": "A-连板",
-     "zt_count": 1,
-     "industry": "黑色家电",
-     "industry_heat": 0.077,
-     "score": 0.235,
-     "action": "✅ 关注买入",
-     "gate_pass": true,
-     "gate_reason": "通过",
-     "pos_pct": 0.18,
-     "pos_note": "首板，轻仓埋伏",
-     "stop_pct": -0.08,
-     "target_pct": 0.16,
-     "max_hold_days": 10,
-     "discipline": [
-      "⛔ 单只 ≤ 18% 仓位，总仓 ≤ 80%",
-      "🛑 硬止损 -8%（到价无条件砍，不补仓）",
-      "🎯 目标 +16% 或 题材退潮即走",
-      "⏱ 最大持仓 10 天，到期强制复盘",
-      "📝 买入前写一句理由 + 信号来源（不写不买）",
-      "🔥 今日已亏 -5% 熔断 → 关 APP"
-     ],
-     "matched": [
-      "连板数达标",
-      "封单达标",
-      "未炸板",
-      "行业热度0.08"
-     ]
-    },
-    {
-     "code": "003007",
-     "name": "直真科技",
-     "path": "A-连板",
-     "zt_count": 1,
-     "industry": "软件开发",
-     "industry_heat": 0.462,
-     "score": 0.226,
-     "action": "✅ 关注买入",
-     "gate_pass": true,
-     "gate_reason": "通过",
-     "pos_pct": 0.18,
-     "pos_note": "首板，轻仓埋伏",
-     "stop_pct": -0.08,
-     "target_pct": 0.16,
-     "max_hold_days": 10,
-     "discipline": [
-      "⛔ 单只 ≤ 18% 仓位，总仓 ≤ 80%",
-      "🛑 硬止损 -8%（到价无条件砍，不补仓）",
-      "🎯 目标 +16% 或 题材退潮即走",
-      "⏱ 最大持仓 10 天，到期强制复盘",
-      "📝 买入前写一句理由 + 信号来源（不写不买）",
-      "🔥 今日已亏 -5% 熔断 → 关 APP"
-     ],
-     "matched": [
-      "连板数达标",
-      "封单达标",
-      "未炸板",
-      "行业热度0.46"
-     ]
-    }
-   ],
-   "trades": [],
-   "trade_count": 0,
-   "advice_count": 6
   }
  ]
 }
